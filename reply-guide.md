@@ -18,7 +18,7 @@
 
 ## Standing facts to reuse
 - No formal membership. Calls and courses are the way in.
-- Global Connection Call (Seeds of Renaissance): several a month, next 7 Jan 2027. Weekly "AI: Making Sense and Taking Action" call, Wednesdays. All on https://luma.com/second-renaissance
+- Global Connection Call (Seeds of Renaissance): several a month, next 7 Jan 2027. Weekly "AI: Making Sense and Taking Action" call, Wednesdays. All on https://seedsofrenaissance.org/events
 - Courses: https://secondrenaissance.net/courses. Join page: https://secondrenaissance.net/join
 - WhatsApp community invite link is already shared by email: https://chat.whatsapp.com/H3j761NIGF8LdzbPixmwTe
 ## Templates
@@ -28,7 +28,7 @@ Tone: warm, short, first name, sign as Asdra. Match the sender's language (Germa
 ### A. Wants to join the community
 > Hi {name},
 > Thank you for your message, lovely to hear from you. There is no formal membership, the easiest way in is through our open calls and the community WhatsApp.
-> - Calls and events (free): https://luma.com/second-renaissance
+> - Calls and events (free): https://seedsofrenaissance.org/events
 > - Courses: https://secondrenaissance.net/courses
 > - How to get involved: https://secondrenaissance.net/join
 > - Community WhatsApp: https://chat.whatsapp.com/H3j761NIGF8LdzbPixmwTe
@@ -43,12 +43,12 @@ Tone: warm, short, first name, sign as Asdra. Match the sender's language (Germa
 ### B2. Hub stay request: hubs are NOT open to outside stays
 > Hi {name},
 > Thank you for writing and for your interest in living or staying with us. We are not taking stays or new residents at our hubs at the moment, and I did not want to leave you waiting without an answer.
-> What is open to everyone: our online calls and courses (https://luma.com/second-renaissance), and the community WhatsApp (https://chat.whatsapp.com/H3j761NIGF8LdzbPixmwTe), where members also share rooms and intentional-community listings (the Conscious Coliving group is the place for this). We have no waitlist at the moment.
+> What is open to everyone: our online calls (https://seedsofrenaissance.org/events) and courses (https://seedsofrenaissance.org/courses), and the community WhatsApp (https://chat.whatsapp.com/H3j761NIGF8LdzbPixmwTe), where members also share rooms and intentional-community listings (the Conscious Coliving group is the place for this). We have no waitlist at the moment.
 > Wishing you a good move to {city}.
 
 ### C. Calls, events and other logistics questions
 > Hi {name},
-> Thanks for getting in touch. The up-to-date schedule for all our calls and events is always on https://luma.com/second-renaissance (times show in your local time zone), and you can sign up there.
+> Thanks for getting in touch. The up-to-date schedule for all our calls and events is always on https://seedsofrenaissance.org/events (times show in your local time zone), and you can sign up there.
 >
 > {If something went wrong, e.g. an empty call or a broken link: sorry about that. Could you send me the link you used, so we can check it and update it?}
 
@@ -59,7 +59,7 @@ Don't reply, even to follow-ups. Log it in `cold-pitches.csv` in the podcast rep
 > Hi {name},
 > Thank you for your interest in working with us. We are not taking on new roles or volunteers right now, but there are good ways to get involved:
 > - How to get involved: https://secondrenaissance.net/join
-> - Open calls and events (free): https://luma.com/second-renaissance
+> - Open calls and events (free): https://seedsofrenaissance.org/events
 > - Community WhatsApp, where members share projects and opportunities (it has a Jobs Board group): https://chat.whatsapp.com/H3j761NIGF8LdzbPixmwTe
 >
 > All the best.
